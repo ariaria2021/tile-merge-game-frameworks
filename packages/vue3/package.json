@@ -15,9 +15,9 @@
     "@game-frameworks/shared": "*",
     "@types/node": "^22.0.0",
     "@vitejs/plugin-vue": "^5.2.0",
-    "@vue/eslint-config-typescript": "^14.0.0",
+    "@vue/eslint-config-typescript": "^14.0.1",
     "eslint": "^9.15.0",
-    "eslint-plugin-vue": "^9.27.0",
+    "eslint-plugin-vue": "^9.33.0",
     "typescript": "~5.7.0",
     "typescript-eslint": "^8.46.4",
     "vite": "^6.0.0"
